@@ -47,3 +47,4 @@ Depois é só acessar `http://127.0.0.1:8000/index/` no navegador.
 
 `Wanderson Deodato Holanda`
 
+"# sistema_escolar_django-main" 
